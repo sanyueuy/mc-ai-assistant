@@ -1,0 +1,14 @@
+# Minecraft AI 助手 - 依赖包
+
+# 核心依赖（必需）
+mcrcon>=0.7.2
+openai>=1.0.0
+
+# 网络请求
+httpx>=0.24.0
+
+# RAG 功能依赖（可选，仅 RAG 版需要）
+langchain-huggingface>=0.0.1
+langchain-community>=0.0.10
+faiss-cpu>=1.7.4
+sentence-transformers>=2.2.0
